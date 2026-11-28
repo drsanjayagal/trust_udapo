@@ -1,0 +1,9 @@
+dataset: covertype
+n_clients: 5
+alpha: 0.5
+seed: 42
+eps_total: 5.0
+rounds: 5
+eps_grid: [1.0, 3.0, 5.0, 8.0, 10.0]
+alpha_grid: [0.1, 0.5, 1.0]
+seeds: [42, 123, 456, 789, 1011]

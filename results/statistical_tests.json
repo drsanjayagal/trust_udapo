@@ -1,0 +1,12 @@
+{
+  "trust-udapo_vs_static-proportional": {
+    "stat": 0.0,
+    "p": 0.25,
+    "n": 3
+  },
+  "trust-udapo_vs_static-uniform": {
+    "stat": 0.0,
+    "p": 0.25,
+    "n": 3
+  }
+}

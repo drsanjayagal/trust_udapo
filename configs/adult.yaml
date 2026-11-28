@@ -1,0 +1,7 @@
+dataset: adult
+n_clients: 5
+alpha: 0.5
+seed: 42
+eps_total: 5.0
+rounds: 5
+seeds: [42, 123, 456]
